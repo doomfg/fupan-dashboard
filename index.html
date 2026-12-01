@@ -49,7 +49,7 @@
 </head>
 <body>
 <header>
-  <div class="brand"><div class="logo">🐾</div><div><h1>小艺 Work · 每日复盘工作台</h1><div class="sub">5标的震荡复盘 · 中美流动性监测</div></div></div>
+  <div class="brand"><div class="logo">🐾</div><div><h1>小艺 Work · 每日复盘工作台</h1><div class="sub">市场底部评估 · 5标的震荡复盘 · 中美流动性监测</div></div></div>
 </header>
 <div class="chips-wrap"><span style="font-size:12px;color:var(--sub);flex:0 0 auto">切换日期</span><select id="dates" title="切换日期"></select></div>
 <main id="main"><div class="empty">加载中…</div></main>
@@ -60,9 +60,10 @@ let IDX=null, cur=null;
 const LBL={
   'reviews':{name:'5标的震荡复盘',em:'📊',cls:'b'},
   'liquidity-cn':{name:'中国流动性',em:'🇨🇳',cls:'g'},
-  'liquidity-us':{name:'美国流动性/信用风险',em:'🗽',cls:'r'}
+  'liquidity-us':{name:'美国流动性/信用风险',em:'🗽',cls:'r'},
+  'bottom':{name:'市场底部五维评估',em:'📉',cls:'b'}
 };
-const ORDER=['reviews','liquidity-us','liquidity-cn'];
+const ORDER=['bottom','reviews','liquidity-us','liquidity-cn'];
 
 async function init(){
   try{ IDX=await (await fetch('index.json?t='+Date.now())).json(); }
@@ -79,6 +80,7 @@ function renderChips(){
     if(IDX.files.reviews[dt])tags.push('复盘');
     if(IDX.files['liquidity-cn'][dt])tags.push('中国');
     if(IDX.files['liquidity-us'][dt])tags.push('美国');
+    if(IDX.files.bottom&&IDX.files.bottom[dt])tags.push('底部');
     const o=document.createElement('option');
     o.value=dt;
     o.textContent=dt+' ｜ '+(tags.length?tags.join('/'):'无');
@@ -100,9 +102,9 @@ async function select(dt){
     const f=IDX.files[k]&&IDX.files[k][dt];
     if(!f)continue;
     const L=LBL[k];
-    html+=`<div class="card"><div class="hd"><span class="em">${L.em}</span>${L.name}<span class="pill ${L.cls}">${k==='reviews'?'日度':'监测'}</span></div><div class="bd" id="bd-${k}-${dt}">加载中…</div></div>`;
+    html+=`<div class="card"><div class="hd"><span class="em">${L.em}</span>${L.name}<span class="pill ${L.cls}">${(k==='reviews'||k==='bottom')?'日度':'监测'}</span></div><div class="bd" id="bd-${k}-${dt}">加载中…</div></div>`;
   }
-  if(!IDX.files.reviews[dt]&&!IDX.files['liquidity-cn'][dt]&&!IDX.files['liquidity-us'][dt])html+='<div class="empty">该日无简报</div>';
+  if(!IDX.files.reviews[dt]&&!IDX.files['liquidity-cn'][dt]&&!IDX.files['liquidity-us'][dt]&&!(IDX.files.bottom&&IDX.files.bottom[dt]))html+='<div class="empty">该日无简报</div>';
   main.innerHTML=html;
   // fetch contents
   for(const k of ORDER){

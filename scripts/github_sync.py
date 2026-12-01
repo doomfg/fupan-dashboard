@@ -27,7 +27,7 @@ def sync_reviews():
     return n
 
 def gen_index():
-    subs = {'reviews': '复盘', 'liquidity-cn': '中国流动性', 'liquidity-us': '美国流动性'}
+    subs = {'reviews': '复盘', 'liquidity-cn': '中国流动性', 'liquidity-us': '美国流动性', 'bottom': '市场底部'}
     dates = set(); files = {s: {} for s in subs}
     for s in subs:
         d = os.path.join(BASE, 'data', s)
