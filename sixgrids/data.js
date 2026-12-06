@@ -1,7 +1,7 @@
 // 六张网项目追踪数据（初始数据：2026-10-23 采集自公开招标/公告/新闻，来源均已标注）
 // 更新方式：新增对象到对应 networks[].projects
 var LIUZHANGWANG_DATA = {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "note": "数据为公开渠道采集的代表性项目，非完整清单；状态与金额以公告为准",
   "networks": [
     {
@@ -134,6 +134,20 @@ var LIUZHANGWANG_DATA = {
           "source": "人民日报/中国经济网",
           "url": "http://bgimg.ce.cn/xwzx/gnsz/gdxw/202611/t20261111_3290527.shtml",
           "batch": "2026-11-15"
+        },
+        {
+          "name": "阿克陶县玉麦康克仁调节水池工程",
+          "province": "新疆维吾尔自治区",
+          "city": "克孜勒苏柯尔克孜自治州阿克陶县",
+          "status": "施工中标候选人公示（2026-12-01，公示至12-03）",
+          "companyRole": "第一中标候选人",
+          "company": "甘肃省水利水电工程局有限责任公司",
+          "amount": "3.0927亿元",
+          "date": "2026-12",
+          "detail": "调节水池工程施工标段，第一中标候选人报价30927.08万元，工期793日历天；招标人为阿克陶县中小型公益性水利工程建设项目中心。",
+          "source": "新疆维吾尔自治区水利厅",
+          "url": "https://slt.xinjiang.gov.cn/xjslt/c114436/202611/98d30faddb2a409290164685b582f287.shtml",
+          "batch": "2026-12-06"
         }
       ]
     },
@@ -323,6 +337,62 @@ var LIUZHANGWANG_DATA = {
           "source": "新浪财经（电鳗财经）",
           "url": "https://finance.sina.com.cn/stock/stockzmt/2026-11-25/doc-inizxtsf1795725.shtml",
           "batch": "2026-11-29"
+        },
+        {
+          "name": "热水750千伏输变电工程",
+          "province": "青海省",
+          "city": "海北藏族自治州刚察县",
+          "status": "开工建设（2026-11-30）",
+          "companyRole": "建设单位",
+          "company": "国网青海省电力公司建设公司",
+          "amount": "总投资约25.97亿元",
+          "date": "2026-11",
+          "detail": "海北州首个750千伏输变电工程，新建1座750千伏变电站、2台2100兆伏安主变压器、750千伏线路268公里、铁塔553基，配套16回330千伏出线，预计2029年1月竣工投产。",
+          "source": "中国西藏网",
+          "url": "http://www.tibet.cn/cn/news/zcdt/202612/t20261203_8077128.html",
+          "batch": "2026-12-06"
+        },
+        {
+          "name": "贵州水城抽水蓄能电站",
+          "province": "贵州省",
+          "city": "六盘水市水城区",
+          "status": "投资建设议案通过（2026-12-03）",
+          "companyRole": "投资建设方",
+          "company": "南方电网储能股份有限公司（六盘水蓄能发电有限公司）",
+          "amount": "动态总投资约85.59亿元",
+          "date": "2026-12",
+          "detail": "规划装机140万千瓦（4×35万千瓦），已获贵州省能源局核准批复，建设期60个月，预计2028年3月开工。",
+          "source": "新浪财经",
+          "url": "https://finance.sina.com.cn/roll/2026-12-03/doc-inkawfaf0348877.shtml",
+          "batch": "2026-12-06"
+        },
+        {
+          "name": "国家电网2026年华中、川渝区域第二次联合采购10kV变压器等（特锐德）",
+          "province": "跨区域（华中、川渝）",
+          "city": "",
+          "status": "中标候选人公示（2026-12-02）",
+          "companyRole": "中标候选人",
+          "company": "青岛特锐德电气股份有限公司",
+          "amount": "约1.04亿元",
+          "date": "2026-12",
+          "detail": "预中标10kV变压器、10kV柱上变压器台成套设备，公示期3日；公司两项目合计预中标约2.38亿元。",
+          "source": "搜狐网",
+          "url": "https://news.sohu.com/a/1109946478_120988533",
+          "batch": "2026-12-06"
+        },
+        {
+          "name": "国家电网2026年部分区域第二次联合采购（北京科锐）",
+          "province": "跨区域",
+          "city": "",
+          "status": "中标及预中标公告（2026-12-03）",
+          "companyRole": "中标及预中标人",
+          "company": "北京科锐配电自动化股份有限公司",
+          "amount": "合计约5.41亿元",
+          "date": "2026-12",
+          "detail": "约占公司2025年营业收入25.14%，涉及国家电网2026年部分区域第二次联合采购相关项目。",
+          "source": "东方财富网",
+          "url": "https://finance.eastmoney.com/a/202612033946550440.html",
+          "batch": "2026-12-06"
         }
       ]
     },
@@ -512,6 +582,20 @@ var LIUZHANGWANG_DATA = {
           "source": "新浪财经/云南发布",
           "url": "https://finance.sina.cn/2026-11-27/detail-inkacksu5698734.d.html",
           "batch": "2026-11-29"
+        },
+        {
+          "name": "浙江云计算数据中心项目（南区）",
+          "province": "浙江省",
+          "city": "杭州市拱墅区",
+          "status": "施工招标（2026-12-03）",
+          "companyRole": "招标人",
+          "company": "",
+          "amount": "投资估算20.06亿元（工程概算5.84亿元）",
+          "date": "2026-12",
+          "detail": "总建筑面积12.71万平方米，建设2栋数据中心、2栋备用厂房、1栋运维中心楼及1座专用110kV变电站。",
+          "source": "新浪财经",
+          "url": "https://finance.sina.cn/2026-12-04/detail-inkaxxmn9620422.d.html",
+          "batch": "2026-12-06"
         }
       ]
     },
@@ -589,6 +673,20 @@ var LIUZHANGWANG_DATA = {
           "source": "郑州市公共资源交易中心",
           "url": "http://zzggzy.zhengzhou.gov.cn/zfcg/005003/20261111/f04b9df6-586b-4797-9bcc-f668484b130a.html",
           "batch": "2026-11-15"
+        },
+        {
+          "name": "安陆市全域通5G-A通信基站建设项目工程总承包（EPC）（一期）",
+          "province": "湖北省",
+          "city": "孝感市安陆市",
+          "status": "监理评标结果公示（2026-12-03开标）",
+          "companyRole": "招标人",
+          "company": "中机（湖北）供应链管理有限公司",
+          "amount": "监理第一候选人报价98.6万元",
+          "date": "2026-12",
+          "detail": "一期EPC工程总承包，监理服务期605天；第一中标候选人为中晟宏宇工程咨询有限公司。",
+          "source": "孝感市政务服务和大数据管理局",
+          "url": "https://xgxz.xiaogan.gov.cn/ggzyjy/jyxx/jsgc/pbjggs/202612/t20261204_602438.shtml",
+          "batch": "2026-12-06"
         }
       ]
     },
@@ -680,6 +778,20 @@ var LIUZHANGWANG_DATA = {
           "source": "北京市公共资源交易服务平台",
           "url": "https://ggzyfw.beijing.gov.cn/cmsbj/u/cms/cn.gov.bjggzyfw.www/202610/6859755763466.pdf",
           "batch": "2026-11-22"
+        },
+        {
+          "name": "六枝特区中心城区城中片区供水管网更新改造工程",
+          "province": "贵州省",
+          "city": "六盘水市六枝特区",
+          "status": "中标结果公告（2026-12-04）",
+          "companyRole": "中标人",
+          "company": "贵州浩疆建筑工程有限公司",
+          "amount": "2936.27万元",
+          "date": "2026-12",
+          "detail": "供水管网更新改造施工，工期365天；招标人为六枝特区水务供排水有限责任公司。",
+          "source": "贵州省公共资源交易平台",
+          "url": "https://ggzy.guizhou.gov.cn/tradeInfo/detailHtml?metaId=1288310564120039424",
+          "batch": "2026-12-06"
         }
       ]
     },
@@ -813,6 +925,34 @@ var LIUZHANGWANG_DATA = {
           "source": "观点网/新浪财经",
           "url": "https://www.guandian.cn/m/show/633542",
           "batch": "2026-11-29"
+        },
+        {
+          "name": "蜀道物流青白江园区",
+          "province": "四川省",
+          "city": "成都市青白江区",
+          "status": "全面开工（2026-12-04）",
+          "companyRole": "建设单位",
+          "company": "蜀道集团",
+          "amount": "",
+          "date": "2026-12",
+          "detail": "占地193亩，位于成都国际铁路港核心区，串联全省9个市州物流园区，依托中欧班列发展公铁、铁海多式联运，计划2028年6月建成投运。",
+          "source": "新浪新闻",
+          "url": "https://k.sina.com.cn/article_6105713761_16bedcc6102002go5u.html",
+          "batch": "2026-12-06"
+        },
+        {
+          "name": "成渝双城经济圈川渝高竹新区冷链物流设施（二期）",
+          "province": "重庆市/四川省",
+          "city": "川渝高竹新区",
+          "status": "中标结果公告（2026-12-01）",
+          "companyRole": "中标人",
+          "company": "江西建工第一建筑有限责任公司",
+          "amount": "1.3754亿元",
+          "date": "2026-12",
+          "detail": "含仓储物流中心仓库及冷链物流设施二期，中标金额137537932.14元；招标人为四川高竹工程建设有限公司。",
+          "source": "重庆市公共资源交易中心",
+          "url": "https://www.cqggzy.com/trade/014/192780e1-1419-475c-bd83-2bbf1411defb?categoryNum=014001004001",
+          "batch": "2026-12-06"
         }
       ]
     }
@@ -841,6 +981,14 @@ var LIUZHANGWANG_DATA = {
     {
       "date": "2026-11-22",
       "count": 7
+    },
+    {
+      "date": "2026-11-29",
+      "count": 5
+    },
+    {
+      "date": "2026-12-06",
+      "count": 10
     }
   ]
 };
