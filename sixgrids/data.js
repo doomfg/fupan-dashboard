@@ -1,7 +1,7 @@
 // 六张网项目追踪数据（初始数据：2026-10-23 采集自公开招标/公告/新闻，来源均已标注）
 // 更新方式：新增对象到对应 networks[].projects
 var LIUZHANGWANG_DATA = {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "note": "数据为公开渠道采集的代表性项目，非完整清单；状态与金额以公告为准",
   "networks": [
     {
@@ -148,6 +148,20 @@ var LIUZHANGWANG_DATA = {
           "source": "新疆维吾尔自治区水利厅",
           "url": "https://slt.xinjiang.gov.cn/xjslt/c114436/202611/98d30faddb2a409290164685b582f287.shtml",
           "batch": "2026-12-06"
+        },
+        {
+          "name": "甘南县2026年农村供水工程升级改造项目（县级资金）",
+          "province": "黑龙江省",
+          "city": "齐齐哈尔市甘南县",
+          "status": "中标结果公告（2026-12-03）",
+          "companyRole": "中标供应商",
+          "company": "黑龙江卓建建筑工程有限公司",
+          "amount": "297.51万元",
+          "date": "2026-12",
+          "detail": "农村供水工程升级改造，含电解法次氯酸钠发生器50型及配套供水泵组设备采购安装，中标金额2,975,083元。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261203_27807205.htm",
+          "batch": "2026-12-13"
         }
       ]
     },
@@ -596,6 +610,34 @@ var LIUZHANGWANG_DATA = {
           "source": "新浪财经",
           "url": "https://finance.sina.cn/2026-12-04/detail-inkaxxmn9620422.d.html",
           "batch": "2026-12-06"
+        },
+        {
+          "name": "2026年北京大学算力中心与数据中心建设采购项目",
+          "province": "北京市",
+          "city": "北京市海淀区",
+          "status": "中标公告（2026-12-02）",
+          "companyRole": "中标供应商",
+          "company": "北京信诺时代科技发展有限公司",
+          "amount": "2370万元",
+          "date": "2026-12",
+          "detail": "采购联想问天WA5480G3服务器9台、华为TaiShan 950 SuperPoD 4台、华为OceanStor Pacific 9546存储节点7台等算力与数据中心设备。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261202_27803091.htm",
+          "batch": "2026-12-13"
+        },
+        {
+          "name": "长城华西银行2026年数据中心基础软硬件采购项目",
+          "province": "四川省",
+          "city": "成都市",
+          "status": "中标结果公示（评审2026-12-09）",
+          "companyRole": "中标供应商",
+          "company": "云南南天电子信息产业股份有限公司、成都思瑞奇信息产业有限公司、北京中科金财科技股份有限公司",
+          "amount": "包件1 1345.71万元；包件2 518.50万元；包件3 256.09万元",
+          "date": "2026-12",
+          "detail": "包件1服务器、包件2存储系统、包件3软件授权，三名中标人分别对应三个包件，合计约2120.3万元。",
+          "source": "长城华西银行",
+          "url": "https://www.gwbank.com.cn/data/tosend/resource/upload/%E9%95%BF%E5%9F%8E%E5%8D%8E%E8%A5%BF%E9%93%B6%E8%A1%8C2026%E5%B9%B4%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%9F%BA%E7%A1%80%E8%BD%AF%E7%A1%AC%E4%BB%B6%E9%87%87%E8%B4%AD%EF%BC%88%E4%B8%BB%E6%9C%BA%E3%80%81%E5%AD%98%E5%82%A8%E5%8F%8A%E8%BD%AF%E4%BB%B6%E8%AE%B8%E5%8F%AF%EF%BC%89%E9%A1%B9%E7%9B%AE%E4%B8%AD%E6%A0%87%E7%BB%93%E6%9E%9C%E5%85%AC%E7%A4%BA.pdf",
+          "batch": "2026-12-13"
         }
       ]
     },
@@ -687,6 +729,20 @@ var LIUZHANGWANG_DATA = {
           "source": "孝感市政务服务和大数据管理局",
           "url": "https://xgxz.xiaogan.gov.cn/ggzyjy/jyxx/jsgc/pbjggs/202612/t20261204_602438.shtml",
           "batch": "2026-12-06"
+        },
+        {
+          "name": "孝南区全域通5G-A通信基站建设项目全过程工程咨询服务",
+          "province": "湖北省",
+          "city": "孝感市孝南区",
+          "status": "中标结果公告（2026-12-09）",
+          "companyRole": "中标供应商（联合体）",
+          "company": "湖北鑫成工程建设监理有限责任公司、大洲设计咨询集团有限公司、华睿诚项目管理有限公司",
+          "amount": "571.39万元",
+          "date": "2026-12",
+          "detail": "为孝南区全域通5G-A通信基站建设项目提供全过程工程咨询服务，中标价5,713,900元，招标人为湖北勰晟城市运营管理有限责任公司。",
+          "source": "湖北省公共资源交易云平台",
+          "url": "https://www.hbbidcloud.cn/xiaonan/jyxx/004005/004005006/20261209/828798ba-752f-43d1-8d52-3a338f8f5f3f.html",
+          "batch": "2026-12-13"
         }
       ]
     },
@@ -792,6 +848,20 @@ var LIUZHANGWANG_DATA = {
           "source": "贵州省公共资源交易平台",
           "url": "https://ggzy.guizhou.gov.cn/tradeInfo/detailHtml?metaId=1288310564120039424",
           "batch": "2026-12-06"
+        },
+        {
+          "name": "商洛市中心城区地下管网及设施感知设备更新项目",
+          "province": "陕西省",
+          "city": "商洛市",
+          "status": "中标结果公告（2026-12-13）",
+          "companyRole": "招标人",
+          "company": "商洛市城市管理局",
+          "amount": "7186.73万元",
+          "date": "2026-12",
+          "detail": "建设城市生命线监测平台，在供水、燃气、热力、排水及桥梁设施加装前端物联感知设备1965套，计划2027年底建成运行。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261213_27870267.htm",
+          "batch": "2026-12-13"
         }
       ]
     },
@@ -953,6 +1023,20 @@ var LIUZHANGWANG_DATA = {
           "source": "重庆市公共资源交易中心",
           "url": "https://www.cqggzy.com/trade/014/192780e1-1419-475c-bd83-2bbf1411defb?categoryNum=014001004001",
           "batch": "2026-12-06"
+        },
+        {
+          "name": "2026年互助县国家现代农业产业园农产品冷链仓储保鲜设施及马铃薯标准化生产基地建设项目",
+          "province": "青海省",
+          "city": "海东市互助土族自治县",
+          "status": "中标结果公告（2026-12-09）",
+          "companyRole": "中标供应商",
+          "company": "青海云展商贸有限公司",
+          "amount": "234.69万元",
+          "date": "2026-12",
+          "detail": "农产品冷链仓储保鲜设施及马铃薯标准化生产基地建设，中标金额2,346,920元，评审总得分95.17。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261209_27850327.htm",
+          "batch": "2026-12-13"
         }
       ]
     }
@@ -989,6 +1073,10 @@ var LIUZHANGWANG_DATA = {
     {
       "date": "2026-12-06",
       "count": 10
+    },
+    {
+      "date": "2026-12-13",
+      "count": 6
     }
   ]
 };
