@@ -61,9 +61,10 @@ const LBL={
   'reviews':{name:'5标的震荡复盘',em:'📊',cls:'b'},
   'liquidity-cn':{name:'中国流动性',em:'🇨🇳',cls:'g'},
   'liquidity-us':{name:'美国流动性/信用风险',em:'🗽',cls:'r'},
-  'bottom':{name:'市场底部五维评估',em:'📉',cls:'b'}
+  'bottom':{name:'市场底部五维评估',em:'📉',cls:'b'},
+  'watchlist':{name:'高分红科技股监控',em:'🎯',cls:'b'}
 };
-const ORDER=['bottom','reviews','liquidity-us','liquidity-cn'];
+const ORDER=['watchlist','bottom','reviews','liquidity-us','liquidity-cn'];
 
 async function init(){
   try{ IDX=await (await fetch('index.json?t='+Date.now())).json(); }
@@ -81,6 +82,7 @@ function renderChips(){
     if(IDX.files['liquidity-cn'][dt])tags.push('中国');
     if(IDX.files['liquidity-us'][dt])tags.push('美国');
     if(IDX.files.bottom&&IDX.files.bottom[dt])tags.push('底部');
+    if(IDX.files.watchlist&&IDX.files.watchlist[dt])tags.push('选股');
     const o=document.createElement('option');
     o.value=dt;
     o.textContent=dt+' ｜ '+(tags.length?tags.join('/'):'无');
@@ -102,9 +104,9 @@ async function select(dt){
     const f=IDX.files[k]&&IDX.files[k][dt];
     if(!f)continue;
     const L=LBL[k];
-    html+=`<div class="card"><div class="hd"><span class="em">${L.em}</span>${L.name}<span class="pill ${L.cls}">${(k==='reviews'||k==='bottom')?'日度':'监测'}</span></div><div class="bd" id="bd-${k}-${dt}">加载中…</div></div>`;
+    html+=`<div class="card"><div class="hd"><span class="em">${L.em}</span>${L.name}<span class="pill ${L.cls}">${(k==='reviews'||k==='bottom'||k==='watchlist')?'日度':'监测'}</span></div><div class="bd" id="bd-${k}-${dt}">加载中…</div></div>`;
   }
-  if(!IDX.files.reviews[dt]&&!IDX.files['liquidity-cn'][dt]&&!IDX.files['liquidity-us'][dt]&&!(IDX.files.bottom&&IDX.files.bottom[dt]))html+='<div class="empty">该日无简报</div>';
+  if(!IDX.files.reviews[dt]&&!IDX.files['liquidity-cn'][dt]&&!IDX.files['liquidity-us'][dt]&&!(IDX.files.bottom&&IDX.files.bottom[dt])&&!(IDX.files.watchlist&&IDX.files.watchlist[dt]))html+='<div class="empty">该日无简报</div>';
   main.innerHTML=html;
   // fetch contents
   for(const k of ORDER){
