@@ -14,7 +14,7 @@ OUT_DIR = os.path.join(BASE, 'data', 'watchlist')
 
 # code, name, 类型, pe_low, pe_high, normal_profit(亿, 可选, 周期股用正常化利润), note
 STOCKS = [
-    ('300866', '安克创新', '成长', 20, 25, None, 'PEG 0.40，增速确定'),
+    ('300866', '安克创新', '成长', 20, 25, None, '2026E按Q4持平修正(31.5亿)，现价中枢偏上'),
     ('002415', '海康威视', '周期成长', 15, 18, None, '蓝筹，股息率支撑'),
     ('688188', '柏楚电子', '成长', 28, 35, None, '高毛利，PEG 偏高'),
     ('300628', '亿联网络', '成熟', 16, 20, None, '分红/扣非 69%，债券替代'),
@@ -27,6 +27,9 @@ STOCKS = [
     ('600183', '生益科技', '周期成长', 15, 18, 65.0, '2026 利润含周期成分，按正常化'),
     ('300327', '中颖电子', 'PB', 2.0, 2.8, None, '业绩未反转，不建议'),
 ]
+
+# 人工修正：2026E 扣非（亿），用于年化明显偏乐观的标的（如 Q4 占比高但 Q3 增速放缓）
+EST_OVERRIDE = {'300866': 31.5}   # 安克：Q4 环比持平修正（原年化 33.49 偏乐观）
 
 H = {'User-Agent': 'Mozilla/5.0', 'Referer': 'https://data.eastmoney.com/'}
 
@@ -100,7 +103,7 @@ def main():
             continue
         price, mcap, pb = qq['price'], qq['mcap'], qq['pb']
         shares = mcap / price if price else 0
-        e = est_2026(d)
+        e = EST_OVERRIDE.get(code) or est_2026(d)
         if typ == 'PB':
             bv = mcap / pb if pb else 0
             buy = lo * bv / shares if shares else 0
