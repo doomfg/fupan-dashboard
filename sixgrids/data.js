@@ -1,7 +1,7 @@
 // 六张网项目追踪数据（初始数据：2026-10-23 采集自公开招标/公告/新闻，来源均已标注）
 // 更新方式：新增对象到对应 networks[].projects
 var LIUZHANGWANG_DATA = {
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "note": "数据为公开渠道采集的代表性项目，非完整清单；状态与金额以公告为准",
   "networks": [
     {
@@ -162,6 +162,62 @@ var LIUZHANGWANG_DATA = {
           "source": "中国政府采购网",
           "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261203_27807205.htm",
           "batch": "2026-12-13"
+        },
+        {
+          "name": "吉林省伊通河防洪治理工程一标段（施工）",
+          "province": "吉林省",
+          "city": "四平市伊通满族自治县",
+          "status": "中标候选人公示（2026-12-18，公示至12-21）",
+          "companyRole": "中标候选人（第一）",
+          "company": "吉林省水利水电工程局集团有限公司",
+          "amount": "1.125亿元（投标报价112,512,411.73元）",
+          "date": "2026-12",
+          "detail": "伊通河防洪治理工程施工一标段，计划工期2026-12-20至2029-12-20（1096日历天）；第二、三候选人分别为中国水利水电第六工程局、中国铁建大桥工程局。",
+          "source": "吉林省公共资源交易中心",
+          "url": "http://www.ggzyzx.jl.gov.cn/jyxx/gcjs/zbhxrgs/202612/t20261218_3696287.html",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "三都县2026年南片区农村水网建设项目I标段施工",
+          "province": "贵州省",
+          "city": "黔南州三都水族自治县",
+          "status": "中标结果公告（2026-12-18）",
+          "companyRole": "中标供应商",
+          "company": "黔南州匀达水利水电工程建设有限责任公司",
+          "amount": "345.2万元",
+          "date": "2026-12",
+          "detail": "农村水网建设项目I标段施工，中标价3,451,991.28元，工期90日历天。",
+          "source": "贵州省公共资源交易云",
+          "url": "https://ggzy.guizhou.gov.cn/tradeInfo/detailHtml?metaId=1293777982820847616&name=%25E9%25BB%2594%25E5%258D%2597%25E5%25B7%259E",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "广西南宁市邕北灌区工程PCCP管集中采购",
+          "province": "广西壮族自治区",
+          "city": "南宁市",
+          "status": "中标候选人公示（2026-12-18，公示至12-23）",
+          "companyRole": "中标候选人（第一）",
+          "company": "国统股份（新疆国统管道股份有限公司）",
+          "amount": "5.87亿元（预中标报价）",
+          "date": "2026-12",
+          "detail": "邕北灌区工程PCCP管集中采购，交货期约55个月，计划2027-05-01开始交货；公司尚未收到中标通知书。",
+          "source": "新浪财经",
+          "url": "https://cj.sina.com.cn/article/norm_detail?url=https%3A//finance.sina.com.cn/7x24/2026-12-18/doc-inkeqcun0597886.shtml&finpagefr=w_110",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "会理市新发镇铜厂新铺子片区新建输配水管网工程初步设计",
+          "province": "四川省",
+          "city": "凉山州会理市",
+          "status": "中标（成交）结果公告（2026-12-18）",
+          "companyRole": "中标供应商",
+          "company": "汉图设计有限公司",
+          "amount": "90.56万元",
+          "date": "2026-12",
+          "detail": "新建输配水管网工程初步设计服务，成交金额905,600元，评审总得分96.33。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261218_27907267.htm",
+          "batch": "2026-12-20"
         }
       ]
     },
@@ -407,6 +463,34 @@ var LIUZHANGWANG_DATA = {
           "source": "东方财富网",
           "url": "https://finance.eastmoney.com/a/202612033946550440.html",
           "batch": "2026-12-06"
+        },
+        {
+          "name": "国家电网2026年各区域第二次联合采购（海兴电力）",
+          "province": "全国",
+          "city": "",
+          "status": "中标公告（2026-12-19）",
+          "companyRole": "中标供应商",
+          "company": "南京海兴电网技术有限公司、宁波恒力达科技有限公司（海兴电力全资子公司）",
+          "amount": "约2.06亿元",
+          "date": "2026-12",
+          "detail": "涵盖一二次融合成套环网箱、柱上断路器、环保气体环网柜、电能计量箱、配电箱等；占海兴电力2025年度营收4.32%，已收到中标通知书。",
+          "source": "上海证券报",
+          "url": "https://paper.cnstock.com/html/2026-12/19/content_2304140.htm",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "南方电网2026年主网一次设备第四批招标",
+          "province": "南方区域",
+          "city": "",
+          "status": "中标（2026-12-18）",
+          "companyRole": "中标供应商",
+          "company": "中国西电（601179.SH）",
+          "amount": "约0.99亿元",
+          "date": "2026-12",
+          "detail": "中国西电中标南方电网主网一次设备第四批，金额0.99亿元（同花顺上市公司口径）。",
+          "source": "东方财富网",
+          "url": "https://caifuhao.eastmoney.com/news/20261219204215803034850",
+          "batch": "2026-12-20"
         }
       ]
     },
@@ -638,6 +722,62 @@ var LIUZHANGWANG_DATA = {
           "source": "长城华西银行",
           "url": "https://www.gwbank.com.cn/data/tosend/resource/upload/%E9%95%BF%E5%9F%8E%E5%8D%8E%E8%A5%BF%E9%93%B6%E8%A1%8C2026%E5%B9%B4%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%9F%BA%E7%A1%80%E8%BD%AF%E7%A1%AC%E4%BB%B6%E9%87%87%E8%B4%AD%EF%BC%88%E4%B8%BB%E6%9C%BA%E3%80%81%E5%AD%98%E5%82%A8%E5%8F%8A%E8%BD%AF%E4%BB%B6%E8%AE%B8%E5%8F%AF%EF%BC%89%E9%A1%B9%E7%9B%AE%E4%B8%AD%E6%A0%87%E7%BB%93%E6%9E%9C%E5%85%AC%E7%A4%BA.pdf",
           "batch": "2026-12-13"
+        },
+        {
+          "name": "中国电信2026年智算超节点（N系列）集群设备集中采购",
+          "province": "全国",
+          "city": "",
+          "status": "中标结果公示（2026-12-16披露）",
+          "companyRole": "中标供应商",
+          "company": "长江计算（烽火通信旗下）",
+          "amount": "超25亿元",
+          "date": "2026-12",
+          "detail": "入围中国电信智算超节点（N系列）集群设备集采，用于构建大规模国产AI算力底座。",
+          "source": "人民财讯/证券时报",
+          "url": "https://news.sohu.com/a/1115739152_639898",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "内蒙古自治区大数据中心政务云智算能力提升项目",
+          "province": "内蒙古自治区",
+          "city": "呼和浩特市",
+          "status": "中标（成交）结果公告（2026-12-18）",
+          "companyRole": "采购人",
+          "company": "内蒙古自治区大数据中心",
+          "amount": "4381.35万元",
+          "date": "2026-12",
+          "detail": "政务云智算能力提升，总中标金额43,813,496元。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261218_27911471.htm",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "中国科学院北京基因组研究所（国家生物信息中心）数据中心体系化能力提升设备采购项目",
+          "province": "北京市",
+          "city": "北京市",
+          "status": "中标公告（2026-12-18）",
+          "companyRole": "中标供应商",
+          "company": "中科麦迪数智科技（苏州）有限责任公司",
+          "amount": "2897万元",
+          "date": "2026-12",
+          "detail": "数据中心体系化能力提升设备1批，中标金额28,970,000元，含中科可控/曙光服务器、锐捷网络设备、深信服安全设备等。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261218_27905417.htm",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "全国海关信息中心广东分中心2026年AI算力服务器采购项目",
+          "province": "广东省",
+          "city": "广州市",
+          "status": "中标结果公告（2026-12-14）",
+          "companyRole": "中标供应商",
+          "company": "广东鸿正软件技术有限公司",
+          "amount": "",
+          "date": "2026-12",
+          "detail": "AI算力服务器采购，广东鸿正软件综合得分83.25排名第一。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261214_27875703.htm",
+          "batch": "2026-12-20"
         }
       ]
     },
@@ -743,6 +883,34 @@ var LIUZHANGWANG_DATA = {
           "source": "湖北省公共资源交易云平台",
           "url": "https://www.hbbidcloud.cn/xiaonan/jyxx/004005/004005006/20261209/828798ba-752f-43d1-8d52-3a338f8f5f3f.html",
           "batch": "2026-12-13"
+        },
+        {
+          "name": "中国移动海南公司2026-2027年一体化大功率基站采购项目",
+          "province": "海南省",
+          "city": "海口市",
+          "status": "中标结果公示（2026-12-16公告）",
+          "companyRole": "中标供应商",
+          "company": "瑞斯康达科技发展股份有限公司",
+          "amount": "209.88万元",
+          "date": "2026-12",
+          "detail": "一体化大功率基站采购中标，金额2,098,800元。",
+          "source": "新浪财经",
+          "url": "https://cj.sina.com.cn/articles/view/7651844612/1c815e204020023o92",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "深圳证券通信有限公司一批裸光纤、专线及互联网线路资源采购（标段5）",
+          "province": "广东省",
+          "city": "深圳市",
+          "status": "成交结果公示（2026-12-15）",
+          "companyRole": "中标供应商",
+          "company": "中国联合网络通信有限公司深圳市分公司",
+          "amount": "67.8万元（含税）",
+          "date": "2026-12",
+          "detail": "运营商专线1条，服务期60个月，含税成交价677,999.84元。",
+          "source": "网易/深交所公告",
+          "url": "https://www.163.com/dy/article/LE6VRFJL05568W0A.html",
+          "batch": "2026-12-20"
         }
       ]
     },
@@ -862,6 +1030,62 @@ var LIUZHANGWANG_DATA = {
           "source": "中国政府采购网",
           "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261213_27870267.htm",
           "batch": "2026-12-13"
+        },
+        {
+          "name": "新沂市临沭路（新戴河-五华路）、马陵山路（江苏路-临沭路）地下综合管廊机电改造工程",
+          "province": "江苏省",
+          "city": "徐州市新沂市",
+          "status": "中标结果公告（2026-12-15）",
+          "companyRole": "中标供应商",
+          "company": "江苏德信建设工程有限公司",
+          "amount": "2683.02万元",
+          "date": "2026-12",
+          "detail": "地下综合管廊机电改造，中标价26,830,228.97元，工期360日历天；建设单位为新沂市城市投资发展集团有限公司。",
+          "source": "徐州市公共资源交易网",
+          "url": "https://ggzy.zwb.xz.gov.cn/jyxx/003001/003001008/20261214/7db803c9-c786-4b29-9c35-3fd540284831.html",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "云州区老城区平房区域地下管网改造工程施工（1标段）",
+          "province": "山西省",
+          "city": "大同市云州区",
+          "status": "中标结果公示（2026-12-18）",
+          "companyRole": "中标供应商",
+          "company": "山西建筑工程集团有限公司",
+          "amount": "9291.54万元",
+          "date": "2026-12",
+          "detail": "老城区平房区域地下管网改造施工1标段，中标价92,915,405.92元，工期730日历天。",
+          "source": "大同市公共资源交易平台",
+          "url": "https://ggzyjy.dt.gov.cn/jyxxgcgs/383259.jhtml",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "天峻县疏勒河第一、二巷管网改造项目",
+          "province": "青海省",
+          "city": "海西州天峻县",
+          "status": "中标（成交）结果公告（2026-12-18）",
+          "companyRole": "采购人",
+          "company": "天峻县交通运输和住房城乡建设局",
+          "amount": "313.94万元",
+          "date": "2026-12",
+          "detail": "疏勒河第一、二巷管网改造，总中标金额3,139,400元。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261218_27910152.htm",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "榆次区城市北部片区地下管网综合改造项目全过程造价咨询",
+          "province": "山西省",
+          "city": "晋中市榆次区",
+          "status": "结果公告（2026-12-18）",
+          "companyRole": "中标供应商",
+          "company": "信誉鼎合咨询有限公司",
+          "amount": "72.49万元",
+          "date": "2026-12",
+          "detail": "全过程造价咨询服务，成交金额724,880元。",
+          "source": "中国政府采购网",
+          "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261218_27911048.htm",
+          "batch": "2026-12-20"
         }
       ]
     },
@@ -1037,6 +1261,34 @@ var LIUZHANGWANG_DATA = {
           "source": "中国政府采购网",
           "url": "http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261209_27850327.htm",
           "batch": "2026-12-13"
+        },
+        {
+          "name": "玉湖冷链（西北）交易中心项目",
+          "province": "陕西省",
+          "city": "咸阳市高新区",
+          "status": "开工（2026-12-14）",
+          "companyRole": "投资建设方",
+          "company": "玉湖冷链（香港玉湖集团）",
+          "amount": "总投资30亿元",
+          "date": "2026-12",
+          "detail": "占地474.83亩、建筑面积33万平方米，建设高标智慧冷库、集配仓储中心、分拨分拣中心及综合服务中心等。",
+          "source": "新浪财经",
+          "url": "https://cj.sina.com.cn/articles/view/9159225962/221eeb26a01901qypf",
+          "batch": "2026-12-20"
+        },
+        {
+          "name": "陆港型国家物流枢纽（江津珞璜片区）多式联运中心项目勘察设计（第二次）",
+          "province": "重庆市",
+          "city": "江津区",
+          "status": "中标候选人公示（2026-12-18，公示至12-22）",
+          "companyRole": "招标人",
+          "company": "重庆江津枢纽港产业园运营集团有限公司",
+          "amount": "最高限价362万元",
+          "date": "2026-12",
+          "detail": "多式联运中心项目勘察设计第二次招标，最高限价3,620,000元。",
+          "source": "重庆市公共资源交易中心",
+          "url": "https://www.cqggzy.com/trade/014/e768d21e-9b08-47fe-a270-b9845f177bb8?categoryNum=014001003",
+          "batch": "2026-12-20"
         }
       ]
     }
@@ -1077,6 +1329,10 @@ var LIUZHANGWANG_DATA = {
     {
       "date": "2026-12-13",
       "count": 6
+    },
+    {
+      "date": "2026-12-20",
+      "count": 18
     }
   ]
 };
