@@ -27,7 +27,7 @@ def sync_reviews():
     return n
 
 def gen_index():
-    subs = {'reviews': '复盘', 'liquidity-cn': '中国流动性', 'liquidity-us': '美国流动性', 'bottom': '市场底部', 'watchlist': '高分红科技股'} 
+    subs = {'reviews': '复盘', 'liquidity-cn': '中国流动性', 'liquidity-us': '美国流动性', 'bottom': '市场底部', 'watchlist': '高分红科技股', 'wyckoff': '威科夫'} 
     dates = set(); files = {s: {} for s in subs}
     for s in subs:
         d = os.path.join(BASE, 'data', s)
@@ -58,6 +58,12 @@ def main():
     log('[1/4] 同步复盘简报')
     n = sync_reviews()
     log('      已同步 %d 份复盘简报' % n)
+    log('[1.5/4] 生成威科夫/模拟盘报告')
+    try:
+        r = subprocess.run(['python3', os.path.join(BASE, 'scripts', 'gen_wyckoff.py')], capture_output=True, text=True)
+        log('      ' + (r.stdout or r.stderr).strip())
+    except Exception as e:
+        log('      威科夫报告生成失败: %s' % e)
     log('[2/4] 重建索引')
     dates = gen_index()
     log('      索引日期数: %d（最新: %s）' % (len(dates), dates[0] if dates else '-'))
