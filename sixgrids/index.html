@@ -50,6 +50,21 @@
   .status { font-size:12px; padding:3px 8px; border-radius:6px; background:#f3f4f6; color:#4b5563; }
   .empty { text-align:center; color:#9ca3af; padding:40px; grid-column:1/-1; }
   .foot { max-width:1200px; margin:24px auto 0; font-size:12px; color:#9ca3af; text-align:center; }
+
+  .pivot { max-width:1200px; margin:24px auto 0; background:#fff; border-radius:12px; border:1px solid #e5e7eb; padding:16px; }
+  .pivot h2 { font-size:18px; margin-bottom:4px; }
+  .pivot .psub { font-size:12px; color:#6b7280; margin-bottom:12px; }
+  .pivot table { width:100%; border-collapse:collapse; font-size:13px; }
+  .pivot th { text-align:left; padding:8px 10px; background:#f8fafc; color:#475569; font-weight:600; border-bottom:1px solid #e5e7eb; white-space:nowrap; }
+  .pivot td { padding:8px 10px; border-bottom:1px solid #f1f5f9; }
+  .pivot tr:hover td { background:#f8fafc; }
+  .pivot .num { text-align:right; font-variant-numeric:tabular-nums; }
+  .pivot .code { font-family:ui-monospace,Menlo,monospace; color:#2563eb; font-size:12px; }
+  .pivot .unlisted { color:#9ca3af; font-size:12px; }
+  .pivot .amt { font-weight:700; color:#047857; }
+  .pivot .rank { color:#9ca3af; width:36px; }
+  .pivot .nets { font-size:12px; color:#6b7280; }
+  .pivot .bar { display:inline-block; height:8px; background:#bfdbfe; border-radius:4px; margin-right:6px; vertical-align:middle; }
 </style>
 </head>
 <body>
@@ -70,6 +85,14 @@
 </div>
 
 <div class="batchbar" id="batchBar"></div>
+
+
+<section class="pivot" id="pivot">
+  <h2>📊 公司订单透视表 · 累计中标金额</h2>
+  <div class="psub">只统计角色为「中标 / 供应商」的项目；联合体取牵头方（第一家）；括号内子公司归母体；金额单位：亿元。<span id="pivotCount"></span></div>
+  <div style="margin-bottom:10px;"><select id="pNet" style="padding:6px 10px;border:1px solid #d1d5db;border-radius:8px;font-size:13px;"></select></div>
+  <div style="overflow-x:auto;"><table id="pivotTable"></table></div>
+</section>
 
 <div id="list"></div>
 <div class="foot">数据来源于公开招标公告、政府公文及权威媒体报道；主体类型区分「中标供应商 / 建设单位 / 招标人 / 运营方」。仅供追踪参考。</div>
@@ -180,6 +203,76 @@
   ['fBatch','fNet','fProv','fStatus'].forEach(id=>document.getElementById(id).addEventListener('change',()=>{renderBatchBar();render();}));
   document.getElementById('fSearch').addEventListener('input',render);
   renderStats(); initFilters(); renderBatchBar(); render();
+  // ===== 公司订单透视表 =====
+  const CODE_MAP = {
+    '平高电气':'600312','特变电工':'600089','许继电气':'000400','中国西电':'601179',
+    '汉缆股份':'002498','大禹节水':'300021','国统股份':'002205','北京科锐':'002350',
+    '长高电气':'002452','特锐德':'300001','金冠电气':'688517','神马电力':'603530',
+    '宏盛华源':'601096','中国卫通':'601698','瑞斯康达':'603803','南天信息':'000948',
+    '中建三局':'601668','中国联通':'600050','南京海兴电网':'603556','江苏通光强能':'300265',
+    '京信网络':'02342.HK','北京城建设计':'01599.HK','中交公路规划设计院':'601800',
+    '四川华鲲振宇':'未上市（高新发展参股）','长江计算':'未上市（中国信科旗下）'
+  };
+  const ALIAS = {
+    '南京海兴电网技术有限公司':'南京海兴电网','江苏通光强能输电线科技有限公司':'江苏通光强能',
+    '云南南天电子信息产业股份有限公司':'南天信息','中国联合网络通信有限公司郑州市分公司':'中国联通',
+    '中国联合网络通信有限公司深圳市分公司':'中国联通','宏盛华源下属子公司':'宏盛华源',
+    '长高电气集团股份公司':'长高电气','湖南长高电气':'长高电气','青岛特锐德电气股份有限公司':'特锐德',
+    '大禹节水集团股份有限公司':'大禹节水','北京科锐配电自动化股份有限公司':'北京科锐',
+    '中建三局集团有限公司':'中建三局','京信网络':'京信网络','北京城建设计发展集团':'北京城建设计',
+    '中交公路规划设计院有限公司':'中交公路规划设计院','四川华鲲振宇':'四川华鲲振宇','长江计算':'长江计算'
+  };
+  function parseAmt(s){
+    if(!s) return null; s=String(s);
+    if(/总投资|累计投资/.test(s)) return null;
+    let m=s.match(/([\d,\.]+)\s*亿元/); if(m) return parseFloat(m[1].replace(/,/g,''));
+    m=s.match(/([\d,\.]+)\s*万元/); if(m) return parseFloat(m[1].replace(/,/g,''))/10000;
+    return null;
+  }
+  function mainName(c){
+    if(!c) return '';
+    let s=String(c).trim();
+    s=s.split(/[（(]/)[0].split(/[、;；]/)[0].replace(/及.*$/,'').replace(/含.*$/,'').replace(/等.*$/,'').trim();
+    if(/^(含|其中)/.test(s)) return '';
+    return ALIAS[s]||s;
+  }
+  function buildPivot(){
+    const agg={};
+    networks.forEach(n=>n.projects.forEach(p=>{
+      const role=p.companyRole||'';
+      if(!/中标|供应商/.test(role)) return;
+      const amt=parseAmt(p.amount); if(amt===null) return;
+      const name=mainName(p.company); if(!name||name.length<2) return;
+      if(!agg[name]) agg[name]={amt:0,n:0,nets:{},proj:[]};
+      agg[name].amt+=amt; agg[name].n++;
+      agg[name].nets[n.name]=1;
+      if(agg[name].proj.length<3) agg[name].proj.push(p.name);
+    }));
+    return Object.entries(agg).map(([k,v])=>({name:k,amt:v.amt,n:v.n,nets:Object.keys(v.nets),proj:v.proj})).sort((a,b)=>b.amt-a.amt);
+  }
+  const PIVOT = buildPivot();
+  function renderPivot(){
+    const sel=document.getElementById('pNet');
+    if(!sel.options.length){
+      sel.innerHTML='<option value="">全部领域</option>'+networks.map(n=>`<option>${n.name}</option>`).join('');
+      sel.addEventListener('change',renderPivot);
+    }
+    const f=sel.value;
+    const rows=PIVOT.filter(x=>!f||x.nets.includes(f));
+    document.getElementById('pivotCount').textContent=` 共 ${rows.length} 家公司 / 合计 ${rows.reduce((s,x)=>s+x.amt,0).toFixed(2)} 亿元`;
+    const max=Math.max(...rows.map(x=>x.amt),0.01);
+    document.getElementById('pivotTable').innerHTML =
+      '<tr><th class="rank">#</th><th>公司</th><th>代码</th><th class="num">累计中标(亿元)</th><th class="num">项目数</th><th>领域</th><th>代表项目</th></tr>'+
+      rows.map((x,i)=>{
+        const code=CODE_MAP[x.name];
+        const codeHtml = code ? (code.includes('HK')||code.includes('未上市') ? `<span class="unlisted">${code}</span>` : `<span class="code">${code}</span>`) : '<span class="unlisted">未上市</span>';
+        return `<tr><td class="rank">${i+1}</td><td><b>${x.name}</b></td><td>${codeHtml}</td>
+          <td class="num"><span class="bar" style="width:${Math.max(2,x.amt/max*60)}px"></span><span class="amt">${x.amt.toFixed(2)}</span></td>
+          <td class="num">${x.n}</td><td class="nets">${x.nets.join(' / ')}</td><td class="nets">${x.proj[0]||''}</td></tr>`;
+      }).join('');
+  }
+  renderPivot();
+
 </script>
 </body>
 </html>
